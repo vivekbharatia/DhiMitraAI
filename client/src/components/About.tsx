@@ -1,5 +1,4 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Award, Globe, Heart, ArrowRight } from "lucide-react";
 import backgroundPattern from "@assets/generated_images/Indian_geometric_background_pattern_c18bf85c.png";
@@ -52,12 +51,6 @@ export function About() {
     }
   ];
 
-  const awards = [
-    "Top 10 AI Consulting Firms in India - 2024",
-    "Excellence in Digital Transformation - CII",
-    "Best Data Engineering Solutions - NASSCOM",
-    "Innovation in AI for Indian SMEs - TiE Award"
-  ];
 
   return (
     <section className="py-24 relative overflow-hidden" id="about">
@@ -143,19 +136,8 @@ export function About() {
           </div>
         </div>
         
-        {/* Awards */}
+        {/* Quote */}
         <div className="text-center">
-          <h3 className="text-3xl font-bold text-foreground mb-8">
-            Recognition & Awards
-          </h3>
-          <div className="flex flex-wrap justify-center gap-4 mb-12">
-            {awards.map((award, index) => (
-              <Badge key={index} variant="secondary" className="px-4 py-2 text-sm">
-                {award}
-              </Badge>
-            ))}
-          </div>
-          
           <div className="bg-primary/5 rounded-2xl p-12 border border-primary/10">
             <blockquote className="text-xl md:text-2xl text-foreground font-medium mb-6 italic">
               "Leading transformation at the heart of our clients' operations, we are renowned 

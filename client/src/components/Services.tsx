@@ -57,7 +57,7 @@ export function Services() {
   const services = [
     {
       icon: dataEngineeringIcon,
-      title: "Data Engineering",
+      title: "Data, Analytic and Artificial Intelligence",
       description: "Build robust data pipelines and infrastructure that scales with your Indian business needs, ensuring compliance with local regulations.",
       features: [
         "Real-time data processing for Indian markets",

@@ -140,7 +140,7 @@ export function Contact() {
                     <SelectValue placeholder="Service of Interest" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="data-engineering">Data Engineering</SelectItem>
+                    <SelectItem value="data-engineering">Data, Analytic and Artificial Intelligence</SelectItem>
                     <SelectItem value="ai-solutions">AI Solutions</SelectItem>
                     <SelectItem value="digital-transformation">Digital Transformation</SelectItem>
                     <SelectItem value="consultation">General Consultation</SelectItem>

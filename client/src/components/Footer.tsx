@@ -25,7 +25,7 @@ export function Footer() {
   //todo: remove mock functionality
   const footerLinks = {
     services: [
-      { name: 'Data Engineering', href: '#' },
+      { name: 'Data, Analytic and Artificial Intelligence', href: '#' },
       { name: 'AI Solutions', href: '#' },
       { name: 'Digital Transformation', href: '#' },
       { name: 'Cloud Migration', href: '#' },
